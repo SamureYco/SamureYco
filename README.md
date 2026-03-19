@@ -3,7 +3,7 @@
 
 Hello, GitHub! 👋
 
-I'm <Samuel A. Reyes Condori>, a student at Brigham Young University-Idaho interested in <Software Development>. Welcome to my GitHub profile!
+I'm Samuel Reyes Condori, a student at Brigham Young University-Idaho interested in Software Development. Welcome to my GitHub profile!
 
 ## About Me
 - I'm currently studying Software Development at BYU-Idaho
@@ -24,6 +24,6 @@ I'm <Samuel A. Reyes Condori>, a student at Brigham Young University-Idaho inter
 
 ## Let's Connect!
 
-- Here is my [LinkedIn](www.linkedin.com/in/samuel-reyes-condori-43195821a) profile
+- Here is my LinkedIn (www.linkedin.com/in/samuel-reyes-condori-43195821a) profile
 
 Feel free to explore my repositories and don't hesitate to reach out. Happy coding! 🚀
