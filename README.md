@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**SamureYco/SamureYco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# <Samuel Reyes Condori>
 
-Here are some ideas to get you started:
+Hello, GitHub! 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm <Samuel A. Reyes Condori>, a student at Brigham Young University-Idaho interested in <Software Development>. Welcome to my GitHub profile!
+
+## About Me
+- I'm currently studying Software Development at BYU-Idaho
+- I'm currently learning Power BI and data analysis
+- My goals are to become an Software Developer and work on impactful projects
+- I enjoy learning new technologies and solving real-world problems
+- Ask me about HTML, CSS, JavaScript, and Python
+
+## Technologies and Tools
+- 💻 Programming Languages: HTML, CSS, JavaScript, Python
+- 🛠️ Tools & Technologies: Git, GitHub, VS Code, Power BI
+- 📚 Currently Learning: Backend development and databases
+
+## Projects and Work
+- 🔹 Check out my repositories to see my projects in web development and programming
+- 🔹 I am constantly improving my skills through personal and academic projects
+
+
+## Let's Connect!
+
+- Here is my [LinkedIn](www.linkedin.com/in/samuel-reyes-condori-43195821a) profile
+
+Feel free to explore my repositories and don't hesitate to reach out. Happy coding! 🚀
